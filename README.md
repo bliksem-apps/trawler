@@ -50,7 +50,7 @@ Trawler can't save private, members-only or age-restricted videos, or a live str
 ## Updates
 
 YouTube changes things now and then. To keep working, Trawler checks for a newer version once a day, when you
-start saving something, and installs it quietly (only after checking the download's SHA-256 checksum). To switch
+start saving something, and installs it quietly (only after checking the download's SHA-256 checksum and its signature). To switch
 this off, run `trawler.exe --auto-update off` from its folder (`%LOCALAPPDATA%\Programs\Trawler`).
 
 ## Privacy

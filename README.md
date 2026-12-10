@@ -3,15 +3,15 @@
   <img alt="Trawler" src="images/readme-header-light.png" width="640">
 </picture>
 
-**Save YouTube videos in full quality.**
+**Save YouTube videos in full quality, or just their sound.**
 
 Trawler is a free add-on for [Tugboat](https://github.com/bliksem-apps/tugboat) on Windows: paste a link to a video
 or a whole playlist, and it saves each one in the best quality on offer, up to 4K at 60 fps, as one file with
-picture and sound.
+picture and sound. Or save only the sound, as MP3 or M4A.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/tugboat-youtube-dark.png">
-  <img alt="Tugboat's YouTube page with Trawler installed" src="images/tugboat-youtube-light.png" width="800">
+  <img alt="Tugboat's YouTube videos page with Trawler installed" src="images/tugboat-youtube-light.png" width="800">
 </picture>
 
 ## Download
@@ -21,7 +21,7 @@ picture and sound.
 
 You need:
 - Windows 11
-- [Tugboat](https://github.com/bliksem-apps/tugboat), the free download manager. Trawler adds a YouTube page to it.
+- [Tugboat](https://github.com/bliksem-apps/tugboat), the free download manager. Trawler adds YouTube to it.
 
 ## Install
 
@@ -30,20 +30,27 @@ You need:
 2. Windows may show "Windows protected your PC", because Trawler isn't code-signed yet. Choose **More info**, then
    **Run anyway**. To check your download first, compare its SHA-256 with the `.sha256` file on the release page
    (in PowerShell: `Get-FileHash trawler-setup-<version>.exe`).
-3. Open Tugboat. A **YouTube** item now appears in the left pane.
+3. Open Tugboat. A **YouTube** item now appears in the left pane, with **Videos** and **Sound** under it.
 
 To remove Trawler: Settings > Apps > Installed apps > Trawler > Uninstall.
 
 ## Using it
 
-Paste a YouTube link into Tugboat (or on its YouTube page):
+Paste a YouTube link into Tugboat (on **Videos**, or anywhere else, for the video; on **Sound** for just the sound):
 - A video link saves that video. A playlist link saves the whole list, one video at a time, into a folder named
   after the playlist.
 - Trawler picks the best quality on offer by itself. Want smaller files? Set **Highest quality** to 1440p, 1080p or
   720p.
 - Videos are saved as `.mkv` (plays in the Windows 11 Media Player and VLC), in your Videos folder unless you choose
   another one.
+- On **Sound**, Trawler saves only the sound: as **MP3** (plays everywhere; converted, about 190 kbps) or **M4A**
+  (YouTube's own AAC sound, unchanged). Choose under **Save as**.
 - Pause and resume whenever you like; a video carries on where it stopped.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/tugboat-sound-dark.png">
+  <img alt="Tugboat's YouTube sound page, saving MP3s" src="images/tugboat-sound-light.png" width="800">
+</picture>
 
 Trawler can't save private, members-only or age-restricted videos, or a live stream while it's still live.
 
